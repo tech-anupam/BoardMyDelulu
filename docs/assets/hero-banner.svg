@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-label="BoardMyDelulu v2.0 Studio Overview Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F7F8FC" />
+      <stop offset="100%" stop-color="#EEF0FF" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5B47E8" />
+      <stop offset="55%" stop-color="#E63973" />
+      <stop offset="100%" stop-color="#008FA3" />
+    </linearGradient>
+    <linearGradient id="padGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6F5CF6" />
+      <stop offset="100%" stop-color="#4A36D8" />
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="956" height="216" rx="24" fill="url(#bgGrad)" stroke="#E3E6F0" stroke-width="2" />
+  <rect x="2" y="2" width="956" height="6" rx="3" fill="url(#accentGrad)" />
+
+  <!-- Subtle Right Decorative Wave & Pad Graphic -->
+  <circle cx="835" cy="112" r="74" fill="#5B47E8" fill-opacity="0.06" />
+  <circle cx="835" cy="112" r="54" fill="#5B47E8" fill-opacity="0.10" />
+  <circle cx="835" cy="112" r="38" fill="url(#padGrad)" />
+  <polygon points="824,95 855,112 824,129" fill="#FFFFFF" />
+
+  <!-- Eq Wave Accent Bars Left of Circle -->
+  <g fill="#5B47E8" fill-opacity="0.72">
+    <rect x="716" y="96" width="6" height="32" rx="3" />
+    <rect x="728" y="82" width="6" height="60" rx="3" />
+    <rect x="740" y="90" width="6" height="44" rx="3" />
+    <rect x="752" y="76" width="6" height="72" rx="3" />
+    <rect x="764" y="94" width="6" height="36" rx="3" />
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="42" y="74" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="38" font-weight="800" fill="#11131A" letter-spacing="-0.5">
+    BoardMyDelulu v2.0
+  </text>
+  <text x="44" y="106" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#52586D">
+    Instant Soundboards · Call Ringtones · Memes &amp; GIFs · Animated Stickers · HD Wallpapers
+  </text>
+
+  <!-- Feature Pill Badges Row -->
+  <g font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700">
+    <rect x="44" y="136" width="114" height="32" rx="16" fill="#5B47E8" fill-opacity="0.11" stroke="#5B47E8" stroke-opacity="0.28" />
+    <text x="101" y="156" text-anchor="middle" fill="#4B38D4">ZERO ADS</text>
+
+    <rect x="170" y="136" width="140" height="32" rx="16" fill="#E63973" fill-opacity="0.10" stroke="#E63973" stroke-opacity="0.28" />
+    <text x="240" y="156" text-anchor="middle" fill="#C9245B">NO LOGIN WALL</text>
+
+    <rect x="322" y="136" width="150" height="32" rx="16" fill="#008FA3" fill-opacity="0.10" stroke="#008FA3" stroke-opacity="0.28" />
+    <text x="397" y="156" text-anchor="middle" fill="#007384">RINGTONES &amp; MP3</text>
+
+    <rect x="484" y="136" width="144" height="32" rx="16" fill="#10B981" fill-opacity="0.11" stroke="#10B981" stroke-opacity="0.30" />
+    <text x="556" y="156" text-anchor="middle" fill="#0A8A5F">LOW BATTERY UI</text>
+  </g>
+</svg>

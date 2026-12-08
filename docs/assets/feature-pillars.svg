@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 200" width="960" height="200" role="img" aria-label="Four Core Pillars of BoardMyDelulu">
+  <g font-family="Segoe UI, Inter, Arial, sans-serif">
+    <!-- Card 1: Audio & Ringtones -->
+    <rect x="2" y="6" width="226" height="188" rx="18" fill="#FFFFFF" stroke="#E4E7F1" stroke-width="1.5" />
+    <circle cx="34" cy="40" r="16" fill="#5B47E8" fill-opacity="0.12" />
+    <path d="M26 40 v-5 m5 9 v-12 m5 15 v-17 m5 13 v-9" stroke="#5B47E8" stroke-width="2.4" stroke-linecap="round" />
+    <text x="60" y="45" font-size="16" font-weight="700" fill="#11131A">Audio &amp; Tones</text>
+    <text x="20" y="80" font-size="12.5" fill="#5D6478">2x2 domed haptic pads</text>
+    <text x="20" y="102" font-size="12.5" fill="#5D6478">Live MyInstants regions</text>
+    <text x="20" y="124" font-size="12.5" fill="#5D6478">Hold for Call Ringtone &amp;</text>
+    <text x="20" y="142" font-size="12.5" fill="#5D6478">Notification Sound</text>
+    <text x="20" y="172" font-size="11.5" font-weight="700" fill="#5B47E8">BACKGROUND SERVICE</text>
+
+    <!-- Card 2: Memes & GIFs -->
+    <rect x="245" y="6" width="226" height="188" rx="18" fill="#FFFFFF" stroke="#E4E7F1" stroke-width="1.5" />
+    <circle cx="277" cy="40" r="16" fill="#E63973" fill-opacity="0.12" />
+    <circle cx="272" cy="37" r="1.8" fill="#E63973" />
+    <circle cx="282" cy="37" r="1.8" fill="#E63973" />
+    <path d="M270 43 q7 6 14 0" fill="none" stroke="#E63973" stroke-width="2.2" stroke-linecap="round" />
+    <text x="303" y="45" font-size="16" font-weight="700" fill="#11131A">Memes &amp; GIFs</text>
+    <text x="263" y="80" font-size="12.5" fill="#5D6478">Worldwide + Indian subs</text>
+    <text x="263" y="102" font-size="12.5" fill="#5D6478">Tenor reaction GIFs &amp;</text>
+    <text x="263" y="124" font-size="12.5" fill="#5D6478">Imgflip meme templates</text>
+    <text x="263" y="146" font-size="12.5" fill="#5D6478">1-tap clipboard URI copy</text>
+    <text x="263" y="172" font-size="11.5" font-weight="700" fill="#E63973">TOKENLESS FEEDS</text>
+
+    <!-- Card 3: HD/4K Wallpapers -->
+    <rect x="488" y="6" width="226" height="188" rx="18" fill="#FFFFFF" stroke="#E4E7F1" stroke-width="1.5" />
+    <circle cx="520" cy="40" r="16" fill="#008FA3" fill-opacity="0.12" />
+    <rect x="511" y="32" width="18" height="16" rx="3" fill="none" stroke="#008FA3" stroke-width="2" />
+    <path d="M513 45 l4 -5 l4 4 l3 -3 l4 4" fill="none" stroke="#008FA3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="546" y="45" font-size="16" font-weight="700" fill="#11131A">Wallpapers</text>
+    <text x="506" y="80" font-size="12.5" fill="#5D6478">Natural-aspect 2x2 grid</text>
+    <text x="506" y="102" font-size="12.5" fill="#5D6478">Edge-to-edge swipe pager</text>
+    <text x="506" y="124" font-size="12.5" fill="#5D6478">Lock &amp; Home screen preview</text>
+    <text x="506" y="146" font-size="12.5" fill="#5D6478">Direct Home / Lock apply</text>
+    <text x="506" y="172" font-size="11.5" font-weight="700" fill="#008FA3">ZERO BLACK EDGES</text>
+
+    <!-- Card 4: Stickers & Vault -->
+    <rect x="731" y="6" width="226" height="188" rx="18" fill="#FFFFFF" stroke="#E4E7F1" stroke-width="1.5" />
+    <circle cx="763" cy="40" r="16" fill="#10B981" fill-opacity="0.12" />
+    <path d="M756 32 h10 l5 5 v10 h-15 z" fill="none" stroke="#10B981" stroke-width="2" stroke-linejoin="round" />
+    <text x="789" y="45" font-size="16" font-weight="700" fill="#11131A">Stickers &amp; Vault</text>
+    <text x="749" y="80" font-size="12.5" fill="#5D6478">Animated WebP stickers</text>
+    <text x="749" y="102" font-size="12.5" fill="#5D6478">Bollywood &amp; gaming packs</text>
+    <text x="749" y="124" font-size="12.5" fill="#5D6478">Favorites Room SQLite DB</text>
+    <text x="749" y="146" font-size="12.5" fill="#5D6478">Disk MP3 + feed caching</text>
+    <text x="749" y="172" font-size="11.5" font-weight="700" fill="#0A8A5F">OFFLINE READY</text>
+  </g>
+</svg>
