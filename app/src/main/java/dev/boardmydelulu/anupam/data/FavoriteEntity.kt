@@ -10,5 +10,6 @@ data class FavoriteEntity(
     val title: String,
     val url: String,
     val mp3: String,
-    val savedAt: Long = System.currentTimeMillis()
+    val savedAt: Long = System.currentTimeMillis(),
+    val padColorHex: String? = null
 )

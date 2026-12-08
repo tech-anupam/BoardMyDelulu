@@ -1,7 +1,9 @@
 package dev.boardmydelulu.anupam.data.model
 
+import androidx.compose.runtime.Immutable
 import kotlinx.serialization.Serializable
 
+@Immutable
 @Serializable
 data class SoundDetail(
     val id: String,
@@ -12,9 +14,11 @@ data class SoundDetail(
     val tags: List<String>,
     val favorites: String,
     val views: String,
-    val uploader: Uploader
+    val uploader: Uploader,
+    val padColorHex: String? = null
 )
 
+@Immutable
 @Serializable
 data class Uploader(
     val username: String,

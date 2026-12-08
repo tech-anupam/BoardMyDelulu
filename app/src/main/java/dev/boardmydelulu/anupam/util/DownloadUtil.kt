@@ -11,16 +11,16 @@ import android.os.Environment
 import android.widget.Toast
 import androidx.core.content.ContextCompat
 import androidx.core.content.FileProvider
+import dev.boardmydelulu.anupam.data.network.NetworkModule
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import okhttp3.Request
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File
 import java.io.FileOutputStream
-import java.net.HttpURLConnection
-import java.net.URL
 
 data class DownloadItem(
     val id: Long,
@@ -50,7 +50,7 @@ object DownloadUtil {
             val fileName = "$sanitized.mp3"
             val request = DownloadManager.Request(Uri.parse(mp3Url))
                 .setTitle(title)
-                .setDescription("BoardMyDelulu")
+                .setDescription("BoardMyDelulu by Anupam Jha")
                 .setNotificationVisibility(DownloadManager.Request.VISIBILITY_VISIBLE_NOTIFY_COMPLETED)
                 .setDestinationInExternalPublicDir(Environment.DIRECTORY_DOWNLOADS, "BoardMyDelulu/$fileName")
                 .setAllowedOverMetered(true)
@@ -150,13 +150,14 @@ object DownloadUtil {
                 val destFile = File(audioDir, "$sanitized.mp3")
 
                 if (!destFile.exists() || destFile.length() == 0L) {
-                    val url = URL(mp3Url)
-                    val connection = url.openConnection() as HttpURLConnection
-                    connection.connectTimeout = 10000
-                    connection.readTimeout = 10000
-                    connection.inputStream.use { input ->
-                        FileOutputStream(destFile).use { output ->
-                            input.copyTo(output)
+                    val req = Request.Builder()
+                        .url(mp3Url)
+                        .header("Referer", "https://www.myinstants.com/")
+                        .build()
+                    NetworkModule.okHttpClient.newCall(req).execute().use { resp ->
+                        val body = resp.body ?: throw IllegalStateException("Empty response")
+                        body.byteStream().use { input ->
+                            FileOutputStream(destFile).use { output -> input.copyTo(output) }
                         }
                     }
                 }
@@ -202,7 +203,10 @@ object DownloadUtil {
     fun shareSoundLink(context: Context, title: String, url: String) {
         val intent = Intent(Intent.ACTION_SEND).apply {
             type = "text/plain"
-            putExtra(Intent.EXTRA_TEXT, "Listen to \"$title\" on BoardMyDelulu:\n$url")
+            putExtra(
+                Intent.EXTRA_TEXT,
+                "Listen to \"$title\" on BoardMyDelulu (by Anupam Jha):\n$url"
+            )
             addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         }
         context.startActivity(Intent.createChooser(intent, "Share Link").apply {

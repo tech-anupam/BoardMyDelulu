@@ -12,3 +12,5 @@ captures/
 *.apk
 *.aab
 boardmydelulu-api/node_modules/
+.impeccable/
+preview/WhatsApp*

@@ -2,5 +2,8 @@
 -keep class kotlinx.serialization.** { *; }
 -keepclassmembers class dev.boardmydelulu.anupam.data.model.** { *; }
 -dontwarn okhttp3.**
+-dontwarn okio.**
 -dontwarn retrofit2.**
+-dontwarn org.jsoup.**
 -keep class retrofit2.** { *; }
+-keep class org.jsoup.nodes.** { *; }

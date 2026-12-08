@@ -52,6 +52,8 @@ okhttp-logging                         = { group = "com.squareup.okhttp3",      
 retrofit-kotlinx-serialization         = { group = "com.jakewharton.retrofit",      name = "retrofit2-kotlinx-serialization-converter", version.ref = "retrofitSerializationConverter" }
 jsoup                                  = { group = "org.jsoup",                     name = "jsoup",                             version.ref = "jsoup" }
 coil-compose                           = { group = "io.coil-kt.coil3",             name = "coil-compose",                      version.ref = "coil" }
+coil-network-okhttp                    = { group = "io.coil-kt.coil3",             name = "coil-network-okhttp",               version.ref = "coil" }
+coil-gif                               = { group = "io.coil-kt.coil3",             name = "coil-gif",                          version.ref = "coil" }
 junit                                  = { group = "junit",                         name = "junit",                             version.ref = "junit" }
 androidx-junit                         = { group = "androidx.test.ext",             name = "junit",                             version.ref = "junitAndroid" }
 androidx-espresso-core                 = { group = "androidx.test.espresso",        name = "espresso-core",                     version.ref = "espresso" }

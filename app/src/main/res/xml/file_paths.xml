@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <paths xmlns:android="http://schemas.android.com/apk/res/android">
     <cache-path name="shared_audio" path="audio/" />
+    <cache-path name="shared_sound_cache" path="sound_cache/" />
+    <cache-path name="shared_wallpapers" path="wallpapers/" />
+    <cache-path name="shared_memes" path="memes/" />
     <external-path name="external_download" path="Download/BoardMyDelulu/" />
+    <external-path name="external_pictures" path="Pictures/BoardMyDelulu/" />
     <external-files-path name="external_files" path="." />
 </paths>
